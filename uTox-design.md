@@ -1,10 +1,3 @@
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
-  <head>
-    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
-    <meta charset="utf-8">
-  </head>
-  <body bgcolor="Black">
-    <font color="#ffffff">
       <h1>uTox compact design (draft)</h1>
       <table width="878" height="1512" cellspacing="2" cellpadding="2"
         border="0">
@@ -79,6 +72,3 @@
           </tr>
         </tbody>
       </table>
-    </font>
-  </body>
-</html>
