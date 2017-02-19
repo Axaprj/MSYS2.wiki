@@ -1,4 +1,5 @@
-      <h1>uTox compact design (draft)</h1>
+<html><body>     
+ <h1>uTox compact design (draft)</h1>
       <table width="878" height="1512" cellspacing="2" cellpadding="2"
         border="0">
         <tbody>
@@ -72,3 +73,4 @@
           </tr>
         </tbody>
       </table>
+</body>     </html>
