@@ -69,6 +69,9 @@
           </tr>
           <tr>
             <td colspan="2" valign="top"><br>
+<a href="https://github.com/Axaprj/MSYS2/blob/master/utox/design/uTox-design.zip">
+GIMP sources
+</a>
             </td>
           </tr>
         </tbody>
